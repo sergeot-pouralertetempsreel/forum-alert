@@ -1,12 +1,6 @@
 {
   "alertes": [
     {
-      "id": "alerte_1797114020634",
-      "titre": "bonne année",
-      "message": "aaaaaaaaaaaaaaaaaaaaaaaaa",
-      "image": ""
-    },
-    {
       "id": "alerte_1783893520778",
       "titre": "NOUVEAU FORUM",
       "message": "Le coin argentique à découvrir dans le \"Clic Technique\".",
