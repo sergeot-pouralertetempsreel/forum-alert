@@ -1,6 +1,12 @@
 {
   "alertes": [
     {
+      "id": "alerte_1798730376690",
+      "titre": "2026 se termine ce soir!",
+      "message": "L'équipe du clic souhaite à tous les cliqueurs un excellent réveillon.",
+      "image": "https://i31.servimg.com/u/f31/19/32/37/01/cf77c410.png"
+    },
+    {
       "id": "alerte_1783893520778",
       "titre": "NOUVEAU FORUM",
       "message": "Le coin argentique à découvrir dans le \"Clic Technique\".",
